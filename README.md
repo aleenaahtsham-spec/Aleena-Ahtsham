@@ -15,7 +15,7 @@
   </a>
 
   <!-- Phone (Dark Blue Custom Badge) -->
-  <a href="tel:+923324042630">
+  <a href="tel:+923000000000">
     <img src="https://img.shields.io/badge/PHONE-4682b4?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone">
   </a>
   
@@ -30,7 +30,7 @@ I am an **Information Technology student** focused on web development, database 
 
 * 📍 **Location:** Lahore, Pakistan
 * 📧 **Email:** aleenaahtsham@gmail.com
-* 📞 **Phone:** 03324042630
+* 📞 **Phone:** *[Replace with your actual Phone Number]*
 
 ---
 
