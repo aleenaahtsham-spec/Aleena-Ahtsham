@@ -19,10 +19,7 @@
     <img src="https://img.shields.io/badge/PHONE-0A192F?style=for-the-badge&logo=whatsapp&logoColor=64ffda" alt="Phone">
   </a>
   
-  <!-- Profile Views -->
-  <img src="https://komarev.com/ghvc/?username=aleenaahtsham-spec&style=for-the-badge&color=0a192f" alt="Profile Views">
-</p>
-
+ 
 ---
 
 ## 👩‍💻 About Me
